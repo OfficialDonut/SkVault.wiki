@@ -32,4 +32,4 @@ The complete list of request events is available on the syntax page. If a plugin
 ```
 It will tell you what request was made that you did not have an event for, in this case, `BalanceRequest`. To prevent the error from showing up again simply add the event.
 
-If you feel that this is too complicated head over to the [automatic linking tutorial=](https://github.com/OfficialDonut/SkVault/wiki/Automatic-Linking-Tutorial) 
+If you feel that this is too complicated head over to the [automatic linking tutorial](https://github.com/OfficialDonut/SkVault/wiki/Automatic-Linking-Tutorial) 
