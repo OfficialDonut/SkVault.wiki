@@ -1,4 +1,6 @@
 # Welcome to the SkVault wiki!
 
 - [Syntax Documentation](https://github.com/OfficialDonut/SkVault/wiki/Syntax-Documentation)
+- [Automatic Linking Tutorial](https://github.com/OfficialDonut/SkVault/wiki/Manual-Linking-Tutorial)
+- [Manual Linking Tutorial](https://github.com/OfficialDonut/SkVault/wiki/Manual-Linking-Tutorial)
 
