@@ -6,7 +6,7 @@ on vault <something> request:
     return <something> to the request
 ```
 
-There are two types of Vault request events: one type expects you to return a simple value to the request and the other type expects you to return an _economy response_ to the request. An economy response gives Vault information about the actions you took upon receiving a request. 
+There are two types of Vault request events: one type expects you to return a simple value to the request (such as a number) and the other type expects you to return an _economy response_ to the request. An economy response gives Vault information about the actions you took upon receiving a request. 
 
 Events with simple value returns:
 On the syntax page, these events will have (Return: number/boolean/string) in their title. The syntax for returning a value in these events is `return [value] %object% [to [the] [vault] request]`
