@@ -1,4 +1,4 @@
-Manual linking is for users who want to be able to fully handle what happens when Vault requests something from their economy. It is still very simple but requires more setup than automatic linking.
+Manual linking is for users who want to be able to fully handle what happens when Vault requests something from their economy. It is still very simple but requires more setup than automatic linking. First you must set `enable_automatic_linking` to false in the SkVault config.
 
 Manual linking revolves around listening for Vault request events and returning something to the requests. The format of your setup will be 
 ```
