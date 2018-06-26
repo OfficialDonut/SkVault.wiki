@@ -25,7 +25,7 @@ on vault balance deposit request:
     return economy response with amount modified event-number, new balance {balances::%player%}, response type success, and error message "none"
 ```
 
-The complete list of request events is available on the syntax page. If a plugin tells Vault to request something that you have not setup a request event for, an error is sent to console assuming the plugin doesn't handle the error (e.g. you don't listen to the balance request event and a plugin tries to get a player's balance). Do not panic! Simply look for this line in the error:
+The complete list of request events is available on the syntax page. If a plugin tells Vault to request something that you have not setup a request event for, an error is sent to console (e.g. you don't listen to the balance request event and a plugin tries to get a player's balance). Do not panic! Simply look for this line in the error:
 ```
 #!#! Stack trace:
 #!#! java.lang.UnsupportedOperationException: BalanceRequest
