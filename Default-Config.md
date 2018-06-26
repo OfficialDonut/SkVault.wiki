@@ -10,3 +10,4 @@ automatic_linking:
   balance_variable: '{balances::%player%}'
   economy_name: Cool Economy
   currency_decimal_places: 2
+```
