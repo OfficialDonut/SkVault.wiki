@@ -9,7 +9,7 @@ on vault <something> request:
 There are two types of Vault request events: one type expects you to return a simple value to the request (such as a number) and the other type expects you to return an _economy response_ to the request. An economy response gives Vault information about the actions you took upon receiving a request. 
 
 **Events with simple value returns:**  
-On the syntax page, these events will have (Return: number/boolean/string) in their title. The syntax for returning a value in these events is `return [value] %object% [to [the] [vault] request]`
+On the syntax page, these events will have (Return: number/boolean/string) in their title. The syntax for returning a value in these events is `return [value] %object% [to [the] [vault] request]`  
 For example:
 ```
 on vault player balance request:
@@ -17,7 +17,7 @@ on vault player balance request:
 ```
 
 **Events with economy response returns:**  
-On the syntax page, these events will have (Return: economy response) in their title. The syntax for returning a value in these events is `return [a] [new] eco[nomy] response [with] [amount [modified]] %number%, [new] [bal[ance]] %number%, [[response] type] (0¦success|1¦failure|2¦not implemented), [and] [error [message] %string% [to [the] [vault] request]`
+On the syntax page, these events will have (Return: economy response) in their title. The syntax for returning a value in these events is `return [a] [new] eco[nomy] response [with] [amount [modified]] %number%, [new] [bal[ance]] %number%, [[response] type] (0¦success|1¦failure|2¦not implemented), [and] [error [message] %string% [to [the] [vault] request]`  
 For example:
 ```
 on vault balance deposit request:
