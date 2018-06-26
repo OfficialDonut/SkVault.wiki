@@ -234,7 +234,7 @@ event-offlineplayer
 </table>
 ## Effects
  
-### Vault - Return Economy Response
+### Vault Request - Return Economy Response
 Returns an economy response to a request from vault
  
 **No examples available yet.**
@@ -254,7 +254,7 @@ return [a] [new] eco[nomy] response [with] [amount [modified]] %number%, [new] [
  
 ---
  
-### Vault - Return Value
+### Vault Request - Return Value
 Returns a value to a request from vault
  
 **No examples available yet.**
