@@ -43,7 +43,7 @@ Called when Vault requests to withdraw from a player's balance
  
 ```java
 on vault withdraw request:
-    remove event-number to {balances::%player%}
+    remove event-number from {balances::%player%}
     return economy response with amount modified event-number, new balance {balances::%player%}, response type success, and error message "none"
 ```
 <details><summary>Syntaxes</summary><p>
