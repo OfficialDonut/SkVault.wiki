@@ -12,9 +12,13 @@ After doing this, you're done! Requests from Vault will now be handled automatic
 
 Optionally there are a couple more values you can define:
 `set auto[matic] [vault] (linking|hooking) eco[nomy] name to %string%`  
+
 `set auto[matic] [vault] (linking|hooking) singular [currency] name to %string%`  
+
 `set auto[matic] [vault] (linking|hooking) plural [currency] name to %string%`  
+
 `set auto[matic] [vault] (linking|hooking) [currency] format to %string%`  
+
 `set auto[matic] [vault] (linking|hooking) [currency] decimal[s] [places] to %number%`  
 
 Full script example:
