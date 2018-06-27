@@ -10,15 +10,11 @@ on script load:
 ```
 After doing this, you're done! Requests from Vault will now be handled automatically using the variable you set. Plugins will be able to hook into your economy and Skript will also hook into your economy so you can use the `player's balance` expression within your own script instead of the variable you linked.
 
-Optionally there are a couple more values you can define:
+Optionally there are a couple more values you can define:  
 `set auto[matic] [vault] (linking|hooking) eco[nomy] name to %string%`  
-
 `set auto[matic] [vault] (linking|hooking) singular [currency] name to %string%`  
-
 `set auto[matic] [vault] (linking|hooking) plural [currency] name to %string%`  
-
 `set auto[matic] [vault] (linking|hooking) [currency] format to %string%`  
-
 `set auto[matic] [vault] (linking|hooking) [currency] decimal[s] [places] to %number%`  
 
 Full script example:
