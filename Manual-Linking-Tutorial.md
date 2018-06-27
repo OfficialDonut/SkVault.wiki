@@ -1,4 +1,4 @@
-Manual linking is for users who want to be able to fully handle what happens when Vault requests something from their economy. It is still very simple but requires more setup than automatic linking. Manual linking is enabled by default but if you enabled automatic linking previously in the script make sure to disable it using the disable effect:  
+Manual linking is for users who want to be able to fully control what happens when Vault requests something from their economy. It is still very simple but requires more setup than automatic linking. Manual linking is enabled by default but if you enabled automatic linking previously in the script make sure to disable it using the disable effect:  
 `disable auto[matic] [vault] (linking|hooking)`
 
 Manual linking revolves around listening for Vault request events and returning something to the requests. The format of your setup will be 
