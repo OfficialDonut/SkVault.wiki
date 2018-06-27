@@ -3,7 +3,7 @@ Automatic linking allows simple automatic handling of Vault requests to your eco
 Automatic linking is disabled by default so you must enable it using the enable effect:  
 `enable auto[matic] [vault] (linking|hooking) (with|using) [bal[ance]] var[iable] %string%` 
  
-The balance variable you define will be the variable that Vault gets player's balances from. The only expressions that can be used in the variable are `%player%`, `%player's uuid%`, and `%uuid of player%`.
+The balance variable you define will be the variable that Vault gets players' balances from. The only expressions that can be used in the variable are `%player%`, `%player's uuid%`, and `%uuid of player%`.
 For example:
 ```
 on script load:
