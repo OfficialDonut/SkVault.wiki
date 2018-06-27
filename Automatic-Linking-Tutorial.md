@@ -30,5 +30,5 @@ on script load:
     set automatic linking currency decimals to 2
 ```
 
-If at any point you want to disable automatic linking use the disable effect:
+If at any point you want to disable automatic linking use the disable effect:  
 `disable auto[matic] [vault] (linking|hooking)`
