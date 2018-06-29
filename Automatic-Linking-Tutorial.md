@@ -1,14 +1,14 @@
 Automatic linking allows simple automatic handling of Vault requests to your economy. It is adequate for most users but if you would like full control over requests from Vault use [manual linking](https://github.com/OfficialDonut/SkVault/wiki/Manual-Linking-Tutorial).
 
 Automatic linking is disabled by default so you must enable it using the enable effect:  
-`enable auto[matic] [vault] (linking|hooking) (with|using) [bal[ance]] var[iable] %string%` 
+`enable auto[matic] [vault] (linking|hooking) (with|using) [bal[ance]] [var[iable]] %objects%` 
  
 The balance variable you define will be the variable that Vault gets players' balances from. The only expressions that can be used in the variable are `%player%`, `%player's uuid%`, and `%uuid of player%`.  
 
 For example:
 ```
 on script load:
-    enable automatic vault linking with balance variable "{balances::%%player%%}"
+    enable automatic vault linking with balance variable {balances::%player%}
 ```
 After doing this, you're done! Requests from Vault will now be handled automatically using the variable you set. Plugins will be able to hook into your economy and Skript will also hook into your economy so you can use the `player's balance` expression within your own script instead of the variable you linked.
 
