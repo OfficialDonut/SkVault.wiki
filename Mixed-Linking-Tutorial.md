@@ -1,4 +1,4 @@
-As of SkVault v1.1, request events will still be called when you have automatic linking enabled. This makes it possible to enable automatic linking and listen for request event at the same time.
+As of SkVault v1.1, request events will still be called when you have automatic linking enabled. This makes it possible to have automatic linking handle some events while other events are handled manually.
 
 If automatic linking is enabled, listening for a request event manually will override the automatic linking for that event only. For example, you could have automatic linking handle everything except balance deposit requests:
 ```
