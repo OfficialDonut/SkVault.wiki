@@ -423,12 +423,12 @@ set auto[matic] [vault] (linking|hooking) eco[nomy] name to %string%
 Enables automatic Vault linking
  
 ```java
-enable automatic vault linking with balance variable "{balances::%%player%%}"
+enable automatic vault linking with balance variable {balances::%player%}
 ```
 <details><summary>Syntaxes</summary><p>
  
 ```java
-enable auto[matic] [vault] (linking|hooking) (with|using) [bal[ance]] var[iable] %string%
+enable auto[matic] [vault] (linking|hooking) (with|using) [bal[ance]] [var[iable]] %objects%
 ```
  
 </p></details>
