@@ -1,0 +1,1 @@
+If automatic linking is enabled, listening for a request event manually will override the automatic linking for that event only. For example, you could have automatic linking handle everything except balance deposit requests. 
