@@ -9,8 +9,8 @@ Called when Vault requests to deposit into a player's balance
  
 ```java
 on vault deposit request:
-    add event-number to {balances::%player%}
-    return economy response with amount modified event-number, new balance {balances::%player%}, response type success, and error message "none"
+    add event-number to {balances::%event-offlineplayer%}
+    return economy response with amount modified event-number, new balance {balances::%event-offlineplayer%}, response type success, and error message "none"
 ```
 <details><summary>Syntaxes</summary><p>
  
@@ -22,8 +22,8 @@ on vault deposit request:
 <details><summary>Event values</summary><p>
  
 ```java
-event-number
 event-offlineplayer
+event-number
 ```
  
 </p></details>
@@ -43,8 +43,8 @@ Called when Vault requests to withdraw from a player's balance
  
 ```java
 on vault withdraw request:
-    remove event-number from {balances::%player%}
-    return economy response with amount modified event-number, new balance {balances::%player%}, response type success, and error message "none"
+    remove event-number from {balances::%event-offlineplayer%}
+    return economy response with amount modified event-number, new balance {balances::%event-offlineplayer%}, response type success, and error message "none"
 ```
 <details><summary>Syntaxes</summary><p>
  
@@ -56,8 +56,8 @@ on vault withdraw request:
 <details><summary>Event values</summary><p>
  
 ```java
-event-number
 event-offlineplayer
+event-number
 ```
  
 </p></details>
@@ -77,7 +77,7 @@ Called when Vault requests to know if a player's balance is greater than a certa
  
 ```java
 on vault check player balance request:
-    if {balances::%player%} is greater than event-number:
+    if {balances::%event-offlineplayer%} is greater than event-number:
         return true
     else:
         return false
@@ -93,6 +93,7 @@ on vault check player balance request:
  
 ```java
 event-offlineplayer
+event-number
 ```
  
 </p></details>
@@ -101,6 +102,39 @@ event-offlineplayer
 <table>
   <th><div title="Since which version it was added.">Since</div></th>
   <td>1.0</td>
+  <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
+  <td>false</td>
+</table>
+ 
+---
+ 
+### On Vault Request - Create Account (Return: boolean)
+Called when Vault requests to create a player economy account
+ 
+```java
+on vault create player account request:
+    set {balances::%event-offlineplayer%} to 0
+    return true
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[on] [vault] create [player] [eco[nomy]] account request
+```
+ 
+</p></details>
+<details><summary>Event values</summary><p>
+ 
+```java
+event-offlineplayer
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.1.5</td>
   <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
   <td>false</td>
 </table>
@@ -235,12 +269,47 @@ event-number
  
 ---
  
+### On Vault Request - Has Account (Return: boolean)
+Called when Vault requests to know if a player has an economy account
+ 
+```java
+on vault player has account request:
+    if {balances::%event-offlineplayer%} is set:
+        return true
+    else:
+        return false
+```
+<details><summary>Syntaxes</summary><p>
+ 
+```java
+[on] [vault] [player] has [eco[nomy]] account request
+```
+ 
+</p></details>
+<details><summary>Event values</summary><p>
+ 
+```java
+event-offlineplayer
+```
+ 
+</p></details>
+<p>
+</p>
+<table>
+  <th><div title="Since which version it was added.">Since</div></th>
+  <td>1.1.5</td>
+  <th><div title="It means if you can cancel this event from happening or not."><a href ="http://bensku.github.io/Skript/effects.html#EffCancelEvent">Cancellable</a></div></th>
+  <td>false</td>
+</table>
+ 
+---
+ 
 ### On Vault Request - Player Balance (Return: number)
 Called when Vault requests a player's balance
  
 ```java
 on vault player balance request:
-    return {balances::%player%}
+    return {balances::%event-offlineplayer%}
 ```
 <details><summary>Syntaxes</summary><p>
  
