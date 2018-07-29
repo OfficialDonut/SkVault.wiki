@@ -22,7 +22,7 @@ Optionally there are a couple more values you can define:
 Full script example:
 ```
 on script load:
-    enable automatic vault linking with balance variable "{balances::%%player%%}"
+    enable automatic vault linking with balance variable {balances::%player%}
     set automatic linking economy name to "Cool Economy"
     set automatic linking singular currency name to "dollar"
     set automatic linking plural currency name to "dollars"
